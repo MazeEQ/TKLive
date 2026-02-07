@@ -1,0 +1,142 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{6d64da66-6ffc-4d0b-9efc-e1482136e5c0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{a4ca7211-cb19-4f47-82da-a06623b8709f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{c34c1daa-93fe-436d-8baf-ec1bb0825b37}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\common">
+      <UniqueIdentifier>{50515d1c-517a-4240-8a04-b6d9aa4e3420}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\char-server">
+      <UniqueIdentifier>{5363bc36-ff71-4a2e-b4e1-665aa84dd7d5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\..\src\common\cli.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\common\conf.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\common\core.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\common\database.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\common\db.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\common\des.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\common\ers.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\common\grfio.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\common\malloc.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\common\mapindex.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\common\md5calc.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\common\msg_conf.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\common\nullpo.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\common\random.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\common\showmsg.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\common\socket.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\common\sql.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\common\strlib.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\common\timer.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\common\utilities.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\common\utils.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\common\winapi.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\char\char.cpp">
+      <Filter>Source Files\char-server</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\char\char_clif.cpp">
+      <Filter>Source Files\char-server</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\char\char_cnslif.cpp">
+      <Filter>Source Files\char-server</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\char\char_logif.cpp">
+      <Filter>Source Files\char-server</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\char\char_mapif.cpp">
+      <Filter>Source Files\char-server</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\char\int_achievement.cpp">
+      <Filter>Source Files\char-server</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\char\int_auction.cpp">
+      <Filter>Source Files\char-server</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\char\int_clan.cpp">
+      <Filter>Source Files\char-server</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\char\int_elemental.cpp">
+      <Filter>Source Files\char-server</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\char\int_guild.cpp">
+      <Filter>Source Files\char-server</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\char\int_homun.cpp">
+      <Filter>Source Files\char-server</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\char\int_mail.cpp">
+      <Filter>Source Files\char-server</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\char\int_mercenary.cpp">
+      <Filter>Source Files\char-server</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\char\int_party.cpp">
+      <Filter>Source Files\char-server</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\char\int_pet.cpp">
+      <Filter>Source Files\char-server</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\char\int_quest.cpp">
+      <Filter>Source Files\char-server</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\char\int_storage.cpp">
+      <Filter>Source Files\char-server</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\src\char\inter.cpp">
+      <Filter>Source Files\char-server</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
